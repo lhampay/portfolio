@@ -1,0 +1,288 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #72A0C1;
+}
+
+.navbar a{
+    color: white;
+    transition: 0.4s ease;
+}
+
+.navbar a:hover{
+    color: grey;
+}
+
+/* .section{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* padding: 20px; */
+    /* box-sizing: border-box; */
+    /* color: white; */
+/* } */
+
+/* hero */
+
+ .hero-section{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 5px auto;
+    
+}
+
+#texbox{
+    margin: 0 auto;
+    text-align: center;
+    font-weight: bolder;
+    font-size: 20px;
+    color: black;   
+}
+#profile{
+    border-radius: 100%;
+}
+
+#profile img{
+    padding: 3px;
+    width: 300px;
+    height:300px;
+    object-fit: cover;
+    border-radius: 100%;
+    
+    
+}
+
+#btn{
+    border: none;
+    padding: 10px 15px;
+    margin-top: 20px;
+    border-radius: 20px;
+    font-weight: bolder;
+    background: linear-gradient(90deg, #4682B4 0%, #3CB371 100%); 
+     box-shadow: 2px 2px 2px #72A0C1;
+    transition: 2s;
+    
+}
+
+#btn:hover{
+     background: linear-gradient(90deg, #A8BBA3 40%, #FDE7B3 100%); 
+     transform: scale(1.05);
+}
+
+
+/* carousel */
+#carouselExampleDark{
+    height: 100vh;
+    width: 100%;
+}
+.carousel-item img{
+     height: 500px;
+     object-fit: cover;
+}
+
+.carousel-caption{
+    top: 50%;
+    transform: translateY(-50%);
+    bottom: auto;
+}
+
+.carousel-caption h5{
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+.carousel-caption p{
+    font-size:1.2rem;   
+}
+
+/* skills */
+
+.main-sec{
+    width: 100%;
+    height: 100vh;
+}
+
+h2{
+    text-align: center;
+    font-weight: bold;
+    padding: 30px;
+}
+
+.cartoon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.c1{
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+}
+.imgcontainer{
+    margin: 10px;
+    width: 30%;
+    height: 300px;
+    background-color: darkturquoise;
+    border-radius: 20px;
+    box-shadow: 1px 1px 2px 1px #9A8678;
+    transition: 2s;
+}
+
+.imgcontainer:hover{
+    transform: scale(1.05);
+}
+
+.imgcontainer img{
+    
+    width: 100%;
+    height: 100%;    
+    border-radius: 20px;
+    object-fit: cover;
+    
+}
+
+
+.textcontainer{
+    margin: 10px;
+    width: 50%;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 1px 1px 2px 1px #9A8678;
+}
+
+.textcontainer h3{
+    text-align: center;
+    color: powderblue;
+   
+}
+.gellery{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    justify-content: center;
+    gap:80px;
+}
+
+.imgbar{
+    margin: 10px 0px 10px 10px;
+    width: 300px;
+    height:300px;
+    border-radius: 20px;
+    box-shadow: 1px 1px 2px 1px #9A8678;
+    transition: 2s;
+}
+
+.imgbar:hover{
+    transform: scale(1.05);
+}
+
+.imgbar img{   
+    width: 100%;
+    height: 100%;  
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.card img{
+    object-fit: cover;
+}
+
+
+.card-hover:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+  padding: 2px;
+  background-color: #202020;
+  color: white;
+  text-align: center;
+  justify-content: center;
+}
+
+i {
+  color: peru;
+  background-color:navajowhite;
+  margin:  10px;
+  border-radius: 20px;
+  transition: 2s;
+  font-size: 30px;
+}
+i:hover{
+    transform: scale(1.05);
+    background-color: darkturquoise;
+}
+
+
+
+@media (max-width:480px){
+    header {
+        flex-direction: column;
+        gap:10px;                
+    
+    }
+
+    .textbox{
+        font-size: 15px;
+        font-weight: lighter;
+        line-height: 1.05;
+        text-align: justify;
+
+    }
+    
+    
+    .hero-section{
+        flex-direction: column-reverse;
+        padding: 5px;
+        gap:10px;
+        text-align: justify;
+        width: 100%;  
+        height: 100vh; 
+}
+
+#profile img{
+    height: 200px;
+    width: 200px;
+}
+
+.cartoon{
+    flex-direction: column;  
+    margin: 15px;
+    
+}
+     
+  .imgcontainer{    
+     width: 90%; 
+     margin: 0 auto;
+     margin-bottom: 15px;     
+}
+
+  .textcontainer{
+      width: 90%;
+      margin: auto;
+    }
+    
+    
+        
+}
+
+
+
+
+
+
